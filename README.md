@@ -83,9 +83,21 @@ I'm curious about technology and enjoy exploring how ideas can be transformed in
 
 > From ideas to working solutions.
 
-Explore my repositories to discover my academic projects, experiments and development journey.
+A collection of projects I have worked on through academic studies, collaboration and practical development.
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UMperera?tab=repositories)
+| Project | Description |
+|---|---|
+| [Subsight Tracker](https://github.com/UMperera/subsight-tracker) | Full-stack application with frontend and backend components. |
+| [IntraLink System](https://github.com/UMperera/IntraLink-system) | Software development project. |
+| [GeoNavigator](https://github.com/UMperera/GeoNavigator) | Application development project. |
+| [Loom Management](https://github.com/UMperera/Loom-Management-) | Collaborative project management web application. |
+| [BlindMatchPAS](https://github.com/UMperera/BlindMatchPAS) | Blind Match Project Approval System — academic coursework. |
+
+<div align="center">
+
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UMperera?tab=repositories)
+
+</div>
 
 ---
 
@@ -119,6 +131,10 @@ Explore my repositories to discover my academic projects, experiments and develo
 ## 06. Let's Connect
 
 <div align="center">
+
+<a href="https://www.linkedin.com/in/upani-movinya-perera-883070326/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
 <a href="https://github.com/UMperera">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
