@@ -112,23 +112,7 @@ A collection of projects I have worked on through academic studies, collaboratio
 
 ---
 
-## 05. GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=UMperera&show_icons=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&hide_border=true" alt="GitHub Statistics"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UMperera&layout=donut&theme=transparent&title_color=60A5FA&hide_border=true" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=UMperera&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 06. Let's Connect
+## 05. Let's Connect
 
 <div align="center">
 
